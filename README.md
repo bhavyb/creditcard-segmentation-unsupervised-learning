@@ -201,4 +201,4 @@ Ward was selected. Average linkage scores higher only because almost everyone fa
 `predict_segment()` in the notebook applies the same preprocessing to a new cardholder and returns the cluster label and persona.
 
 ## Video
-Video link: PASTE_YOUR_VIDEO_URL_HERE
+Video link: https://drive.google.com/drive/folders/1TeBtMGUH2hxxc55-yUYEStagIlZsNbDd
